@@ -5,7 +5,7 @@
 - Demandez l'accès au répo privé [Alliance-Assets](https://github.com/Byak0/Alliance-Assets) à @Byako
 
 # Développeurs : Le répo public "Alliance"
-## Récupérez la dernière version d'Alliance
+## Récupérer la dernière version d'Alliance
 - Clonez la branche "dev" de [Alliance](https://github.com/Byak0/Alliance) depuis Visual Studio
 ## Récupérer les assets
 - Ouvrez GitHub Desktop et connectez-vous à votre compte GitHub.

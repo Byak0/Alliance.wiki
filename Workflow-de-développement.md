@@ -6,7 +6,7 @@
 
 # Développeurs : Le répo public "Alliance"
 ## Récupérez la dernière version d'Alliance
-- Clonez la branche "dev" de [Alliance](https://github.com/Byak0/Alliance) depuis Visual Studio
+- Clonez la branche "dev" de [Alliance-Assets](https://github.com/Byak0/Alliance-Assets) depuis Visual Studio
 ## Récupérer les assets
 - Ouvrez GitHub Desktop et connectez-vous à votre compte GitHub.
 - Cliquez sur "File > Clone Repository", et sélectionnez le répertoire Byak0/Alliance.

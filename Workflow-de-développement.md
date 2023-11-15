@@ -19,6 +19,6 @@
 - Commitez et poussez vos changements.
 ## Fusionner vos modifications avec la branche dev
 - Allez sur le répo [Alliance](https://github.com/Byak0/Alliance).
-- Cliquez sur "Pull requests" > "New pull request".
+- Cliquez sur "[Pull requests](https://github.com/Byak0/Alliance/pulls)" > "[New pull request](https://github.com/Byak0/Alliance/compare)".
 - Sélectionnez "base: dev" et "compare: [votre branche]".
 - Créez la pull request. Un autre membre de l'équipe devra la valider avant qu'elle soit intégrée.

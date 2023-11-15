@@ -12,6 +12,7 @@
 - Cliquez sur "File > Clone Repository", et sélectionnez le répertoire Byak0/Alliance-Assets.
 - Une fois que tout est téléchargé, une pop-up apparait pour initialiser Git LFS. Cliquez sur Accepter.
 - Cliquez sur "Show in Explorer" pour voir les fichiers dans l'explorateur.
+- Exécutez le fichier "Deploy.cmd" et suivez les instructions.
 ## Faire vos modifications
 - Créez votre propre branche de travail.
 - Faites vos modifications.

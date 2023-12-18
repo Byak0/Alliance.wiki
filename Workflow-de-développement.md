@@ -11,7 +11,7 @@ Alliance est découpé en 2 parties :
 - Le code, sur le répertoire public [Alliance](https://github.com/Byak0/Alliance)
 
 Vous avez besoin de ces 2 parties pour faire fonctionner Alliance correctement.
-## 1) Récupérer les assets sur le répertoire privé "Alliance Assets"
+## 1) Récupérer les assets sur le répertoire privé "Alliance-Assets"
 - Ouvrez GitHub Desktop et connectez-vous à votre compte GitHub.
 - Cliquez sur "File > Clone Repository", et sélectionnez le répertoire Byak0/Alliance-Assets.
 - Une fois que tout est téléchargé, une pop-up apparait pour initialiser Git LFS. Cliquez sur Accepter.

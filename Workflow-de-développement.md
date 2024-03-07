@@ -22,7 +22,7 @@ Vous avez besoin de ces 2 parties pour faire fonctionner Alliance correctement.
 - Faites un build de la solution
 ## 3) C'est prêt !
 - Dans Visual Studio, lancez le jeu en démarrant le projet "Alliance.Client"
-- Dans une autre instance de Visual Studio, lancez le serveur en démarrant le projet "Alliance.Server"
+- Dans une autre instance de Visual Studio, lancez le serveur en démarrant le projet "Alliance.Server" (plus d'infos dans **[Héberger votre propre serveur](https://github.com/Byak0/Alliance/wiki/H%C3%A9berger-un-serveur)**)
 
 ___
 

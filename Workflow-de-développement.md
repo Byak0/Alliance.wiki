@@ -1,6 +1,6 @@
 # Prérequis
 - [Créer un compte GitHub](https://github.com/)
-- Installer "Mount & Blade II Dedicated Server" depuis votre bibliothèque Steam (afficher les outils si vous ne le voyez pas)
+- Installer "Mount & Blade II Dedicated Server" depuis votre bibliothèque Steam (affichez les outils si vous ne le voyez pas)
 ___
 
 # Mettre en place l'environnement de travail

@@ -1,7 +1,9 @@
 # Héberger votre propre serveur
 - Lancez votre jeu en multijoueur. Dans le menu d'accueil, ouvrez la console et tapez **customserver.gettoken** pour obtenir un token valable 3 mois. Il vous permet d'héberger une vingtaine de serveurs avec votre compte de jeu.
 - Depuis l'interface de gestion de votre box internet, ouvrez le port 7210 en TCP/UDP.
-- Lancez votre serveur en ouvrant le fichier `C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Dedicated Server\bin\Win64_Shipping_Server\Alliance_Start.bat`
+- Pour démarrer votre serveur :
+  - soit directement depuis votre instance de Visual Studio <img width="259" height="34" alt="Capture d&#39;écran 2026-03-28 001430" src="https://github.com/user-attachments/assets/b7d2bb68-61a3-4619-8cd2-7c9b9b51571d" />
+  - soit en lançant le fichier `C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Dedicated Server\bin\Win64_Shipping_Server\Alliance_Start.bat`
 
 ## Impossible de rejoindre votre serveur ?
 - Vérifiez si votre parefeu autorise bien le port 7210.

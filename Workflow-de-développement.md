@@ -13,7 +13,12 @@ ___
 - Faites un build de la solution
 ## 2) C'est prêt !
 - Dans Visual Studio, lancez le jeu en démarrant le projet "Alliance.Client"
+<img width="231" height="34" alt="image" src="https://github.com/user-attachments/assets/9e481bf4-227e-4573-a468-3e12a9537add" />
+
+
 - Dans une autre instance de Visual Studio, lancez le serveur en démarrant le projet "Alliance.Server" (plus d'infos dans **[Héberger votre propre serveur](https://github.com/Byak0/Alliance/wiki/H%C3%A9berger-un-serveur)**)
+<img width="259" height="34" alt="image" src="https://github.com/user-attachments/assets/7f348eeb-5125-4b29-a1f3-6a635d21b851" />
+
 
 ___
 
